@@ -4,7 +4,7 @@
   "name": "Supermodel",
   "description": "Sega Model 3 arcade emulator.",
   "version": "0.3a-20260726-git-b7d8acd",
-  "image": "ghcr.io/containerpak/supermodel@sha256:de3883065faf09d2663d1c1b92a6ddcbb431971e7c8286ff6048b51a8f879b18",
+  "image": "ghcr.io/containerpak/supermodel@sha256:27ec2075bfb8644609fe38c4e2e8ab24d450f5d418fa3d96d6ab1f66d83606ef",
   "binaries": [
     "/usr/bin/supermodel"
   ],
